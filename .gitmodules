@@ -1,0 +1,6 @@
+[submodule "team_1"]
+	path = team_1
+	url = https://github.com/danim-travel/danim-frontend.git
+[submodule "team_2"]
+	path = team_2
+	url = https://github.com/Ie-ight/travel-maker-frontend.git
