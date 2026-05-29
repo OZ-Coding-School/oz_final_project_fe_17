@@ -4,3 +4,6 @@
 [submodule "team_2"]
 	path = team_2
 	url = https://github.com/Ie-ight/travel-maker-frontend.git
+[submodule "team_3"]
+	path = team_3
+	url = https://github.com/hopezip/gembti_FE.git
